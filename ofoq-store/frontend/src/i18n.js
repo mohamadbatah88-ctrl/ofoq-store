@@ -1,0 +1,28 @@
+export const T = {
+  ar: {
+    brand: 'أُفق', search: 'ابحث عن منتج… مثل: سماعة', searchBtn: 'بحث', other: 'EN', theme: 'تبديل الوضع الليلي',
+    eyebrow: 'مخزوننا ومتاجر عالمية في مكان واحد', title: 'كل ما تحتاجه، تحت أُفق واحد',
+    lead: 'قارن الأسعار بين المتاجر واشترِ بثقة، من أدوات المنزل حتى ملحقات سيارتك.',
+    all: 'كل الأقسام', filters: 'تصفية النتائج', store: 'المتجر المصدر', anyStore: 'كل المتاجر', min: 'أقل سعر', max: 'أعلى سعر',
+    rating: 'التقييم', anyRating: 'أي تقييم', andUp: 'فأكثر', sort: 'الترتيب', newest: 'الأحدث', price_asc: 'السعر: من الأقل', price_desc: 'السعر: من الأعلى', top: 'الأعلى تقييمًا',
+    reset: 'مسح التصفية', results: 'عدد المنتجات', products: 'المنتجات', empty: 'لا توجد منتجات مطابقة. جرّب كلمة أخرى أو وسّع التصفية.',
+    buy: 'اشترِ الآن', visit: 'اشترِ من المتجر', out: 'نفدت الكمية', noRating: 'بلا تقييم بعد', more: 'عرض المزيد', loading: 'جارٍ التحميل…',
+    demo: 'وضع العرض: المنتجات والأسعار المعروضة بيانات تجريبية وليست عروضًا حقيقية.',
+    demoBuy: 'هذه نسخة عرض. الشراء يعمل بعد تشغيل الخادم.', error: 'تعذّر إتمام الطلب. راجع البيانات وحاول مرة أخرى.',
+    checkout: 'إتمام الشراء', email: 'البريد الإلكتروني', phone: 'رقم الهاتف', address: 'العنوان', qty: 'الكمية', pay: 'طريقة الدفع', confirm: 'متابعة إلى الدفع', cancel: 'إلغاء',
+    foot: 'قد نحصل على عمولة عند الشراء من المتاجر الخارجية عبر روابطنا.',
+  },
+  en: {
+    brand: 'Ofoq', search: 'Search products… e.g. headphones', searchBtn: 'Search', other: 'ع', theme: 'Toggle dark mode',
+    eyebrow: 'Our stock and global stores in one place', title: 'Everything you need, on one horizon',
+    lead: 'Compare prices across stores and buy with confidence, from home goods to car accessories.',
+    all: 'All categories', filters: 'Filters', store: 'Source store', anyStore: 'All stores', min: 'Min price', max: 'Max price',
+    rating: 'Rating', anyRating: 'Any rating', andUp: '& up', sort: 'Sort', newest: 'Newest', price_asc: 'Price: low to high', price_desc: 'Price: high to low', top: 'Top rated',
+    reset: 'Clear filters', results: 'Products found', products: 'Products', empty: 'Nothing matches. Try another word or widen the filters.',
+    buy: 'Buy now', visit: 'Buy at store', out: 'Out of stock', noRating: 'Not rated yet', more: 'Show more', loading: 'Loading…',
+    demo: 'Preview mode: products and prices shown are sample data, not real offers.',
+    demoBuy: 'This is a preview. Buying works once the server is running.', error: 'The order could not be placed. Check your details and try again.',
+    checkout: 'Checkout', email: 'Email', phone: 'Phone', address: 'Address', qty: 'Quantity', pay: 'Payment method', confirm: 'Continue to payment', cancel: 'Cancel',
+    foot: 'We may earn a commission when you buy from external stores through our links.',
+  },
+};
